@@ -1,5 +1,5 @@
 # SkyGuard AI
-
+ 
 Real-time, explainable anomaly detection for **temperature, atmospheric pressure and relative humidity** from
 Automatic Weather Stations, designed for remote and data-sparse Indian deployments.
 
